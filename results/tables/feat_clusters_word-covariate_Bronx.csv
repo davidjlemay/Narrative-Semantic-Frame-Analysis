@@ -1,0 +1,19 @@
+zfstat1 Locative Vs Performative,,,,,,,,,,,,,,,,,,,,,,,,,
+Cluster Index,Voxels,P,-log10(P),Z-MAX,Z-MAX X (mm),Z-MAX Y (mm),Z-MAX Z (mm),Z-COG X (mm),Z-COG Y (mm),Z-COG Z (mm),Record Number,X coor,Y coor,Z coor,Level 1,Level 2,Level 3,Level 4,Level 5,Range (mm),,,,,
+3.0,4321.0,2.53e-14,13.6,4.08,-16.0,-46.0,-2.0,1.28,-68.7,15.1,3.0,-16.0,-46.0,-2.0,Left Cerebrum,Occipital Lobe,Lingual Gyrus,Gray Matter,Brodmann area 19,0.0,,,,,
+2.0,623.0,0.00433,2.36,4.06,62.0,-16.0,8.0,56.1,-20.7,7.85,2.0,62.0,-16.0,8.0,Right Cerebrum,Temporal Lobe,Transverse Temporal Gyrus,Gray Matter,Brodmann area 42,2.0,,,,,
+1.0,431.0,0.036,1.44,4.8,-44.0,-28.0,6.0,-43.4,-29.0,9.32,1.0,-44.0,-28.0,6.0,Left Cerebrum,Temporal Lobe,Superior Temporal Gyrus,Gray Matter,Brodmann area 41,0.0,,,,,
+zfstat2 Performative Vs Locative,,,,,,,,,,,,,,,,,,,,,,,,,
+Cluster Index,Voxels,P,-log10(P),Z-MAX,Z-MAX X (mm),Z-MAX Y (mm),Z-MAX Z (mm),Z-COG X (mm),Z-COG Y (mm),Z-COG Z (mm),Record Number,X coor,Y coor,Z coor,Level 1,Level 2,Level 3,Level 4,Level 5,Range (mm),,,,,
+2.0,2838.0,5.03e-10,9.3,6.24,-56.0,-16.0,4.0,-53.9,-14.5,-2.66,2.0,-56.0,-16.0,4.0,Left Cerebrum,Temporal Lobe,Superior Temporal Gyrus,Gray Matter,Brodmann area 22,2.0,,,,,
+1.0,1639.0,1.31e-06,5.88,5.4,56.0,-18.0,4.0,58.4,-12.7,-0.0014,1.0,56.0,-18.0,4.0,Right Cerebrum,Temporal Lobe,Superior Temporal Gyrus,Gray Matter,Brodmann area 41,2.0,,,,,
+zstat1 Locative,,,,,,,,,,,,,,,,,,,,,,,,,
+Cluster Index,Voxels,P,-log10(P),Z-MAX,Z-MAX X (mm),Z-MAX Y (mm),Z-MAX Z (mm),Z-COG X (mm),Z-COG Y (mm),Z-COG Z (mm),COPE-MAX,COPE-MAX X (mm),COPE-MAX Y (mm),COPE-MAX Z (mm),COPE-MEAN,Record Number,X coor,Y coor,Z coor,Level 1,Level 2,Level 3,Level 4,Level 5,Range (mm)
+4.0,8169.0,1.62e-22,21.8,4.23,-16.0,-46.0,-2.0,1.35,-66.1,18.8,47.4,6.0,-42.0,4.0,16.6,4.0,-16.0,-46.0,-2.0,Left Cerebrum,Occipital Lobe,Lingual Gyrus,Gray Matter,Brodmann area 19,0.0
+3.0,907.0,0.000266,3.58,4.22,62.0,-16.0,8.0,55.4,-21.6,7.71,27.7,64.0,-16.0,12.0,12.4,3.0,62.0,-16.0,8.0,Right Cerebrum,Temporal Lobe,Transverse Temporal Gyrus,Gray Matter,Brodmann area 42,2.0
+2.0,709.0,0.00179,2.75,3.61,14.0,76.0,6.0,24.9,66.1,9.2,23.5,0.0,70.0,12.0,13.0,2.0,14.0,76.0,6.0,No Gray Matter found,,,,,
+1.0,591.0,0.00606,2.22,4.94,-44.0,-28.0,6.0,-43.7,-28.5,9.36,25.1,-52.0,-22.0,8.0,13.0,1.0,-44.0,-28.0,6.0,Left Cerebrum,Temporal Lobe,Superior Temporal Gyrus,Gray Matter,Brodmann area 41,0.0
+zstat2 Performative,,,,,,,,,,,,,,,,,,,,,,,,,
+Cluster Index,Voxels,P,-log10(P),Z-MAX,Z-MAX X (mm),Z-MAX Y (mm),Z-MAX Z (mm),Z-COG X (mm),Z-COG Y (mm),Z-COG Z (mm),COPE-MAX,COPE-MAX X (mm),COPE-MAX Y (mm),COPE-MAX Z (mm),COPE-MEAN,Record Number,X coor,Y coor,Z coor,Level 1,Level 2,Level 3,Level 4,Level 5,Range (mm)
+2.0,3440.0,1.49e-11,10.8,6.35,-56.0,-16.0,4.0,-53.7,-13.6,-3.82,46.2,-58.0,-14.0,4.0,16.4,1.0,-56.0,-16.0,4.0,Left Cerebrum,Temporal Lobe,Superior Temporal Gyrus,Gray Matter,Brodmann area 22,2.0
+1.0,2153.0,5.96e-08,7.22,5.52,56.0,-18.0,4.0,57.9,-11.0,-2.12,31.2,64.0,-12.0,6.0,15.5,2.0,56.0,-18.0,4.0,Right Cerebrum,Temporal Lobe,Superior Temporal Gyrus,Gray Matter,Brodmann area 41,2.0

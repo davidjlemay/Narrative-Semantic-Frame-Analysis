@@ -1,0 +1,37 @@
+Cluster Index,Cortical Structure,X,Y,Z,Z-Score
+6.0,"60% Lateral Occipital Cortex, superio division, 5% Occipital Pole, 70% Right Cerebral Cortex",30.0,-84.0,28.0,4.43
+6.0,"74% Occipital Pole, 71% Left Cerebral Cortex",-2.0,-96.0,2.0,4.23
+6.0,"63% Occipital Pole, 56% Left Cerebral Cortex, 12% Right Cerebral Cortex",0.0,-96.0,10.0,4.2
+6.0,"45% Occipital Fusiform Gyrus, 18% Lingual Gyrus, 16% Temporal Occipital Fusiform Cortex, 79% Left Cerebral Cortex",-24.0,-66.0,-12.0,4.14
+6.0,"41% Lingual Gyrus, 17% Intracalcarine Cortex, 60% Right Cerebral Cortex",8.0,-72.0,2.0,4.07
+6.0,"56% Occipital Pole, 59% Left Cerebral Cortex",-10.0,-100.0,8.0,4.04
+5.0,"42% Planum Temporale, 9% Superio Temporal Gyrus, posterior division, 58% Right Cerebral Cortex",64.0,-20.0,8.0,4.18
+5.0,"43% Middle Temporal Gyrus, anterior division, 8% Superior Temporal Gyrus, 57% Right Cerebral Cortex",52.0,0.0,-26.0,3.61
+5.0,"49% Superior Temporal Gyrus, anterior division, 29% Middle Temporal Gyrus, anterior division, 88% Right Cerebral Cortex",58.0,0.0,-14.0,3.53
+5.0,"57% Middle Temporal Gyrus, posterior division, 11% Superior Temporal Gyrus, posterior division, 10% Middle Temporal Gyrus, anterior division, 94% Right Cerebral Cortex",54.0,-14.0,-12.0,3.45
+5.0,"78% Temporal Pole, 83% Right Cerebral Cortex",54.0,10.0,-20.0,3.42
+5.0,"39% Superior Temporal Gyrus, posterior division 86% Right Cerebral Cortex",70.0,-28.0,6.0,3.4
+4.0,"47% Frontal Pole, 48% Right Cerebral Cortex",16.0,72.0,10.0,3.93
+4.0,"55% Frontal Pole, 58% Right Cerebral Cortex",6.0,70.0,14.0,3.72
+4.0,"23% Frontal Pole, 26% Right Cerebral Cortex",38.0,58.0,22.0,3.48
+4.0,"59% Paracingulate Gyrus, 18% Frontal Medial Cortex, 45% Left Cerebral Cortex, 45% Right Cerebral Cortex",0.0,50.0,-4.0,3.34
+4.0,"34% Paracingulate Gyrus, 18% Superior Frontal Gyrus, 61% Right Cerebral Cortex",8.0,50.0,22.0,3.33
+4.0,"39% Frontal Pole, 46% Right Cerebral Cortex",30.0,62.0,22.0,3.32
+3.0,"23% Precentral Gyrus, 18% Postcentral Gyrus, 47% RCC",6.0,-30.0,80.0,3.72
+3.0,"9% Postcentral Gyrus, 5% Precentral Gyrus, 17% Left Cerebral Cortex",0.0,-44.0,72.0,3.57
+3.0,"47% Precentral Gyrus, 7% Superior Frontal Gyrus, 62% Right Cerebral Cortex",8.0,-18.0,78.0,3.54
+3.0,"9% Precuneuous Cortex, 7% Postcentral Gyrus, 22% Left Cerebral Cortex",-2.0,-52.0,70.0,3.52
+3.0,"68% Precentral Gyrus, 76% RCC",2.0,-26.0,64.0,3.42
+3.0,"39% Postcentral Gyrus, 10% Precuneous Cortex, 10% Precentral Gyrus, 63% RCC",2.0,-38.0,72.0,3.42
+2.0,"53% Frontal Pole, 57% RCC",22.0,50.0,42.0,3.46
+2.0,"36% Superior Frontal Gyrus, ",24.0,28.0,42.0,3.44
+2.0,"29% Superior Frontal Gyrus, 19% Frontal Pole, 8% Middle Frontal Gyrus, 73% RCC",20.0,34.0,46.0,3.42
+2.0,7% RCC,28.0,40.0,52.0,3.3
+2.0,24% Frontal Lobe,14.0,58.0,44.0,3.25
+2.0,"51% Frontal Pole, 15% Superior Frontal Gyrus, 11% Middle Frontal Gyrus, 85%RCC",26.0,38.0,46.0,3.21
+1.0,"7% Middle Temporal Gyrus, psoterior division, 10%LCC",-44.0,-28.0,8.0,4.48
+1.0,"22% Planum Temporale, 20% Heschl Gyrus (H1 and H2), 42% LCC",-40.0,-28.0,10.0,4.42
+1.0,"31% Planum Temporale, 20% Central Opercular Cortex, 19% Heschl Gyrus (H1 and H2), 8% Parietal Operculum Cortex, 81% LCC",-56.0,-22.0,10.0,3.41
+1.0,"35% Insular Cortex, 22% Heschl's Gyrus (H1 and H2), 15% Planum Polare, 95% LCC",-38.0,-22.0,2.0,3.27
+1.0,"47% Heschl's Gyrus (H1 and H2), 19% Planum Temporale, 71% LCC",-52.0,-20.0,6.0,3.24
+1.0,"46% Superior Temporal Gyrus, anterior division, 21% Middle Temporal Gyrus, anterior division, 84% LCC",-52.0,-4.0,-16.0,3.21

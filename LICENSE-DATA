@@ -1,0 +1,15 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 David John Lemay
+
+This licence covers the derived data, tables and figures in this repository:
+data/ and results/. You may share and adapt this material for non-commercial
+purposes, provided you give appropriate credit, link to the licence, and
+indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+The code (notebooks/, scripts/, analysis/) is licensed under MIT; see LICENSE.
+
+The fMRI data come from the Narratives dataset on OpenNeuro (ds002345) and are
+not redistributed here; their own licence and citation requirements apply.

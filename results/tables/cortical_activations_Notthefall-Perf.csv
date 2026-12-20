@@ -1,0 +1,6 @@
+Cluster Index,Cortical Area,Voxels,P,-log10(P),Z-MAX,Z-MAX X (mm),Z-MAX Y (mm),Z-MAX Z (mm)
+5.0,Left Temporal Gyrus/Planum Temporale,1191.0,4.91e-10,9.31,4.1,-60.0,-32.0,6.0
+4.0,Right Planum Temporale/Temporal Gyrus,1128.0,1.26e-09,8.9,3.81,64.0,-10.0,2.0
+3.0,Left Middle and Inferior Frontal Gyrus,627.0,4.95e-06,5.31,3.69,-50.0,18.0,30.0
+2.0,Right Precentral Gyrus,507.0,4.86e-05,4.31,3.34,38.0,-22.0,64.0
+1.0,Right Middle Frontal Gyrus,224.0,0.0261,1.58,3.18,56.0,34.0,24.0

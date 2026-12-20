@@ -1,0 +1,60 @@
+index,In,Out,Duration,Value,Frame
+0.0,00:00:15,00:00:22,00:00:07,L,"Location_in_time, Locative_relation, Operating_a_system, Partitive"
+1.0,00:00:22,00:00:27,00:00:04,,
+2.0,00:00:27,00:00:35,00:00:08,P,Ingest_substance
+3.0,00:00:36,00:00:41,00:00:05,P,"Performers_and_roles, Required_event, Measurable_attributes, Education_teaching, Temporal_subregion, Range"
+4.0,00:00:41,00:01:03,00:00:21,P,"Thriving, Operating_a_system, Experiencer_focus, Frequency, Getting, Biological_urge, Proportional_quantity, Degree, Degree, Cardinal_numbers, Cardinal_numbers, Cogitation"
+5.0,00:01:03,00:01:12,00:00:08,L,"Degree, Trendiness"
+6.0,00:01:13,00:01:22,00:00:08,L,"Degree, Idiosyncrasy, Degree"
+7.0,00:01:22,00:01:29,00:00:07,T,"Familiarity, Proportional_quantity, Calendric_unit, Degree"
+8.0,00:01:30,00:01:33,00:00:03,P,"Type, Partitive"
+9.0,00:01:33,00:01:42,00:00:08,L,"Locative_relation, Spatial_contact, Placing, Spatial_contact, Self_motion"
+10.0,00:01:42,00:01:48,00:00:06,P,"Temporal_collocation, Degree, Operating_a_system"
+11.0,00:01:49,00:01:57,00:00:08,L,"Operating_a_system, Difficulty, Location_in_time, Calendric_unit"
+12.0,00:01:58,00:02:09,00:00:10,L,"Degree, Performers_and_roles, Time_vector, Locative_relation"
+13.0,00:02:09,00:02:24,00:00:14,L,"Performers_and_roles, Political_locales, Locative_relation, Locative_relation"
+14.0,00:02:24,00:02:35,00:00:10,P,"Cause_change_of_position_on_a_scale, Point_of_dispute, Partitive, Degree, Frequency, Locative_relation"
+15.0,00:02:35,00:02:51,00:00:15,P,"Simple_name, Experiencer_focus"
+16.0,00:02:51,00:02:55,00:00:04,,
+17.0,00:02:56,00:03:01,00:00:04,P,Performers_and_roles
+18.0,00:03:02,00:03:06,00:00:04,P,"Operating_a_system, Operating_a_system, Type"
+19.0,00:03:07,00:03:24,00:00:17,L,"Cardinal_numbers, Entity, Locative_relation, Performers_and_roles"
+20.0,00:03:25,00:03:36,00:00:10,L,"Spatial_contact, Cause_change, Locative_relation, Communication"
+21.0,00:03:37,00:03:40,00:00:02,,
+22.0,00:03:41,00:03:53,00:00:11,L,"Concessive, Touring, Degree, Communication, Cause_change, Reasoning, Performers_and_roles, Degree, Ingest_substance, Being_named, Locative_relation, Locative_relation, Locative_relation"
+23.0,00:03:54,00:03:58,00:00:03,P,"Awareness, Thriving, Degree, Performers_and_roles"
+24.0,00:03:58,00:04:02,00:00:03,L,"Proportional_quantity, Locative_relation, Locale_by_use, Subordinates_and_superiors"
+25.0,00:04:02,00:04:04,00:00:02,L,"Cogitation, Locative_relation"
+26.0,00:04:04,00:04:12,00:00:07,L,"Locative_relation, Degree, Hostile_encounter, Locative_relation"
+27.0,00:04:12,00:04:20,00:00:07,P,"Accompaniment, Locative_relation, People"
+28.0,00:04:21,00:04:36,00:00:15,P,"Building_subparts, Performers_and_roles, Ingest_substance, Locative_relation, Categorization"
+29.0,00:04:37,00:04:43,00:00:06,L,"Likelihood, Personal_relationship, Locative_relation, Locative_relation"
+30.0,00:04:45,00:05:16,00:00:30,L,"Degree, Time_vector, Relative_time, Experience_bodily_harm, Locative_relation, Seeking, Sole_instance, Location_in_time"
+31.0,00:05:18,00:05:21,00:00:03,,
+32.0,00:05:21,00:05:29,00:00:08,P,"Cogitation, Degree"
+33.0,00:05:29,00:05:32,00:00:02,,
+34.0,00:05:33,00:05:47,00:00:14,P,"Partitive, Kinship, Getting, Expensiveness, Proportional_quantity"
+35.0,00:05:47,00:05:54,00:00:07,L,"Likelihood, Spatial_contact, Facial_expression"
+36.0,00:05:56,00:06:03,00:00:06,P,"Experiencer_focus, Containers"
+37.0,00:06:04,00:06:06,00:00:02,,
+38.0,00:06:07,00:06:16,00:00:08,L,"Proportional_quantity, Locative_relation"
+39.0,00:06:16,00:06:26,00:00:09,P,"Education_teaching, Entity, Desirability, Locative_relation, Education_teaching, Temporal_collocation"
+40.0,00:06:27,00:06:28,00:00:01,,
+41.0,00:06:29,00:06:34,00:00:05,P,"Seeking, Communication_noise"
+42.0,00:06:35,00:06:42,00:00:06,P,"Halt, Buildings, Cause_change, Social_event"
+43.0,00:06:43,00:06:54,00:00:10,P,"Degree, Calendric_unit, Thriving, Hedging, Goal, Sex, Communication"
+44.0,00:06:56,00:07:14,00:00:18,L,"Performers_and_roles, Locative_relation, Ordinal_numbers"
+45.0,00:07:14,00:07:26,00:00:11,L,"Change_position_on_a_scale, Noise_makers, Self_motion, Change_of_leadership, Degree, Performers_and_roles"
+46.0,00:07:26,00:07:28,00:00:01,,
+47.0,00:07:29,00:07:33,00:00:03,,
+48.0,00:07:33,00:07:44,00:00:10,L,"Temporal_collocation, Locative_relation, Partitive, Getting, Morality_evaluation, Relative_time, Locative_relation, Cause_change, Facial_expression, Experiencer_focus"
+49.0,00:07:46,00:07:53,00:00:07,P,"Experience_bodily_harm, Locative_relation, Cardinal_numbers, Cogitation, Performers_and_roles, Time_vector, Experience_bodily_harm"
+50.0,00:07:54,00:07:59,00:00:04,P,"Touring, Performers_and_roles, Level_of_force_resistance, Locative_relation, Hiring"
+51.0,00:07:59,00:08:02,00:00:02,,
+52.0,00:08:02,00:08:19,00:00:16,L,"Used_up, Ordinal_numbers, Temporal_collocation, Performers_and_roles, Spatial_contact, Experience_bodily_harm, Locative_relation, Locative_relation, Proportional_quantity, Organization"
+53.0,00:08:20,00:08:23,00:00:03,L,"Relative_time, Locative_relation"
+54.0,00:08:23,00:08:32,00:00:08,L,"Seeking, Locative_relation, Experiencer_focus, Quantified_mass, Performers_and_roles, Time_vector, Boundary, Cardinal_numbers"
+55.0,00:08:34,00:08:35,00:00:00,,
+56.0,00:08:37,00:08:49,00:00:12,L,"Quantified_mass, Calendric_unit"
+57.0,00:08:51,00:08:59,00:00:08,P,"Reason, Hedging"
+58.0,00:08:59,00:09:10,00:00:11,P,"Awareness, Partitive"

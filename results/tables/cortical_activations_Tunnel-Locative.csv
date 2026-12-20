@@ -1,0 +1,4 @@
+,Cortical Structure,Voxels,P,-log10(P),Z-MAX,Z-MAX X (mm),Z-MAX Y (mm),Z-MAX Z (mm)
+1.0,Left Temporal Gyrus (Heschl’s Gyrus),2226.0,2.35e-15,14.6,5.12,-56.0,-14.0,6.0
+2.0,Left Frontal Cortex,318.0,0.00276,2.56,3.66,-42.0,4.0,54.0
+3.0,Right Temporal Gyrus,282.0,0.00615,2.21,3.73,50.0,-32.0,8.0

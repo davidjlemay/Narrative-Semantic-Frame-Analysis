@@ -1,0 +1,12 @@
+name: localising-meaning
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - nltk
+  - nilearn
+  - openpyxl
+  - jupyterlab

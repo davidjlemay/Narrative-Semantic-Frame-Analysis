@@ -1,0 +1,147 @@
+index,In,Onset (s),Out,Duration,Duration (s),Locative,Performative,Frame
+0.0,00:00:00,0,00:00:04,00:00:04,4,0.0,0.0,"Calendric_unit, Means"
+1.0,00:00:13,13,00:00:33,00:00:20,20,1.0,0.0,"Calendric_unit, Locative_relation, Increment, Existence, Continued_state_of_affairs, Feeling, Degree, Sharpness, Substance"
+2.0,00:00:34,34,00:00:43,00:00:09,9,0.0,1.0,"Performers_and_roles, People_by_vocation"
+3.0,00:00:44,44,00:00:51,00:00:06,6,0.0,0.0,
+4.0,00:00:51,51,00:00:56,00:00:04,4,1.0,0.0,"Locative_relation, Trendiness"
+5.0,00:00:57,57,00:00:58,00:00:00,0,0.0,0.0,
+6.0,00:00:59,59,00:01:06,00:00:07,7,1.0,1.0,"Locative_relation, Type, Degree, Catching_fire, Desirability, Locative_relation, Performers_and_roles, Change_position_on_a_scale, Change_position_on_a_scale, Locative_relation"
+7.0,00:01:18,78,00:01:23,00:00:05,5,1.0,0.0,"Relative_time, Spatial_contact, Bringing, Being_awake, Locative_relation, Touring"
+8.0,00:01:24,84,00:01:34,00:00:09,9,1.0,0.0,"Locative_relation, Concessive, Political_locales, Sole_instance, Locative_relation"
+9.0,00:01:35,95,00:01:39,00:00:03,3,0.0,0.0,"Proportional_quantity, Age"
+10.0,00:01:40,100,00:01:50,00:00:09,9,0.0,0.0,
+11.0,00:01:51,111,00:01:57,00:00:05,5,0.0,1.0,"Forgiveness, Performers_and_roles"
+12.0,00:02:04,124,00:02:14,00:00:09,9,0.0,0.0,"Spatial_contact, Partitive"
+13.0,00:02:15,135,00:02:21,00:00:06,6,0.0,0.0,"Time_vector, Proportional_quantity, Building_subparts"
+14.0,00:02:23,143,00:02:36,00:00:13,13,1.0,1.0,"Luck, Negation, Desirability, Locative_relation, Performers_and_roles, Political_locales, Cause_change_of_phase, Proportional_quantity, Personal_relationship, Likelihood, Businesses"
+15.0,00:02:43,163,00:02:51,00:00:08,8,1.0,0.0,"Desirability, Locative_relation, Touring, Experiencer_focus"
+16.0,00:02:52,172,00:02:59,00:00:06,6,1.0,0.0,"Temporal_collocation, Communication"
+17.0,00:03:00,180,00:03:04,00:00:03,3,1.0,0.0,"Calendric_unit, Locative_relation, Hiring, Statement, Communication, Likelihood"
+18.0,00:03:05,185,00:03:16,00:00:10,10,0.0,0.0,"Means, Roadways, Hit_or_miss"
+19.0,00:03:16,196,00:03:21,00:00:05,5,0.0,0.0,Increment
+20.0,00:03:23,203,00:03:28,00:00:04,4,1.0,0.0,Location_in_time
+21.0,00:03:35,215,00:03:40,00:00:05,5,1.0,0.0,"Awareness, Locative_relation, Age"
+22.0,00:03:41,221,00:03:45,00:00:03,3,0.0,0.0,"Continued_state_of_affairs, Aggregate, Getting"
+23.0,00:03:46,226,00:03:52,00:00:05,5,0.0,0.0,
+24.0,00:03:53,233,00:04:01,00:00:07,7,0.0,0.0,"Desirability, Desirability"
+25.0,00:04:10,250,00:04:23,00:00:13,13,0.0,0.0,"Proportional_quantity, Calendric_unit, Goal"
+26.0,00:04:24,264,00:04:25,00:00:01,1,0.0,0.0,
+27.0,00:04:27,267,00:04:39,00:00:12,12,1.0,0.0,"Degree, Locative_relation, Ingest_substance, Temporal_collocation"
+28.0,00:04:39,279,00:04:42,00:00:02,2,0.0,0.0,Trendiness
+29.0,00:04:43,283,00:04:57,00:00:14,14,0.0,0.0,"Calendric_unit, Thriving"
+30.0,00:04:57,297,00:04:59,00:00:01,1,0.0,0.0,
+31.0,00:05:00,300,00:05:07,00:00:06,6,0.0,1.0,"Thriving, Give_impression, Type, Performers_and_roles, Likelihood, Calendric_unit"
+32.0,00:05:09,309,00:05:11,00:00:02,2,0.0,1.0,"Degree, Required_event, Ingest_substance, Performers_and_roles"
+33.0,00:05:21,321,00:05:31,00:00:10,10,1.0,0.0,"Locative_relation, Filling, Ingest_substance, Event_instance"
+34.0,00:05:32,332,00:05:37,00:00:04,4,1.0,0.0,"Event_instance, Temporal_collocation, Becoming_aware"
+35.0,00:05:39,339,00:05:54,00:00:14,14,0.0,1.0,"Calendric_unit, Frequency, Calendric_unit, Performers_and_roles"
+36.0,00:05:54,354,00:05:59,00:00:05,5,0.0,1.0,"Proportional_quantity, Performers_and_roles, Partitive"
+37.0,00:06:08,368,00:06:19,00:00:10,10,1.0,0.0,"Relative_time, Building_subparts, Hearsay"
+38.0,00:06:19,379,00:06:31,00:00:12,12,1.0,0.0,Location_in_time
+39.0,00:06:32,392,00:06:43,00:00:10,10,0.0,0.0,"Intoxicants, Sex"
+40.0,00:06:46,406,00:06:49,00:00:03,3,1.0,0.0,"Building_subparts, Locative_relation, Building_subparts"
+41.0,00:06:53,413,00:06:58,00:00:05,5,0.0,0.0,"Calendric_unit, Calendric_unit"
+42.0,00:07:01,421,00:07:17,00:00:15,15,0.0,1.0,"Quantified_mass, Research, Presentation_of_mitigation, Calendric_unit, Performers_and_roles, Calendric_unit"
+43.0,00:07:17,437,00:07:32,00:00:15,15,0.0,1.0,"Partitive, Partitive, Performers_and_roles, Cogitation"
+44.0,00:07:40,460,00:08:06,00:00:25,25,1.0,1.0,"Attempt, Locative_relation, Performers_and_roles, Sent_items, Familiarity, Degree, Processing_materials, Text, Proportional_quantity"
+45.0,00:08:06,486,00:08:12,00:00:06,6,1.0,0.0,"Familiarity, Degree, Locative_relation"
+46.0,00:08:14,494,00:08:21,00:00:07,7,1.0,0.0,"Time_vector, Locative_relation, Closure"
+47.0,00:08:26,506,00:08:32,00:00:06,6,0.0,1.0,"Performers_and_roles, Performers_and_roles"
+48.0,00:08:33,513,00:08:40,00:00:06,6,1.0,0.0,"Morality_evaluation, Temporal_collocation, Seeking, Halt, Spatial_contact"
+49.0,00:08:40,520,00:08:54,00:00:13,13,1.0,1.0,"Memory, Temporal_collocation, Certainty, Performers_and_roles, Vehicle, Spatial_contact"
+50.0,00:08:54,534,00:08:59,00:00:04,4,0.0,0.0,
+51.0,00:09:07,547,00:09:11,00:00:04,4,0.0,0.0,
+52.0,00:09:11,551,00:09:21,00:00:09,9,0.0,0.0,"Hedging, Ingest_substance, Body_parts, Degree, Ingest_substance, Degree"
+53.0,00:09:22,562,00:09:24,00:00:02,2,0.0,0.0,Degree
+54.0,00:09:25,565,00:09:40,00:00:15,15,1.0,0.0,"Likelihood, Communication, Fining, Desirability, Getting, Locative_relation, Desirability, Proportional_quantity, Likelihood, Concessive, Becoming_aware"
+55.0,00:09:42,582,00:09:46,00:00:04,4,0.0,0.0,Experiencer_focus
+56.0,00:09:47,587,00:09:51,00:00:03,3,0.0,0.0,"Desirability, Frequency, Statement"
+57.0,00:09:51,591,00:09:57,00:00:06,6,0.0,0.0,Calendric_unit
+58.0,00:09:58,598,00:10:08,00:00:10,10,1.0,0.0,"Categorization, Ingest_substance, Locative_relation, Part_orientational, Ingest_substance, Degree, Desirability, Preventing_or_letting, Commerce_buy, Partitive"
+59.0,00:10:11,611,00:10:13,00:00:01,1,0.0,0.0,
+60.0,00:10:13,613,00:10:17,00:00:04,4,0.0,0.0,
+61.0,00:10:22,622,00:10:25,00:00:03,3,0.0,0.0,
+62.0,00:10:33,633,00:10:38,00:00:05,5,0.0,0.0,"Hedging, Hedging, Idiosyncrasy, Proportional_quantity"
+63.0,00:10:39,639,00:10:52,00:00:12,12,0.0,0.0,Request
+64.0,00:10:54,654,00:10:58,00:00:04,4,0.0,0.0,Stimulus_focus
+65.0,00:10:59,659,00:11:11,00:00:12,12,0.0,0.0,"Ingestion, Locative_relation, Catching_fire, Degree, Age"
+66.0,00:11:27,687,00:11:32,00:00:04,4,1.0,0.0,Locative_relation
+67.0,00:11:35,695,00:11:44,00:00:09,9,0.0,1.0,"Performers_and_roles, Certainty, Perception_active, Quantified_mass, Cogitation, Facial_expression, Preventing_or_letting, Placing, Spatial_contact"
+68.0,00:11:46,706,00:11:49,00:00:03,3,0.0,0.0,Building_subparts
+69.0,00:11:50,710,00:12:04,00:00:14,14,1.0,0.0,"Substance, Desirability, Measurable_attributes, Part_ordered_segments, Substance, Non-gradable_proximity, Locative_relation"
+70.0,00:12:05,725,00:12:12,00:00:07,7,1.0,0.0,"Locative_relation, Spatial_contact, Architectural_part, Substance, Substance"
+71.0,00:12:12,732,00:12:22,00:00:09,9,0.0,0.0,"Desirability, Degree"
+72.0,00:12:22,742,00:12:24,00:00:01,1,0.0,1.0,Performers_and_roles
+73.0,00:12:24,744,00:12:27,00:00:03,3,1.0,0.0,"Locative_relation, Entity"
+74.0,00:12:35,755,00:12:39,00:00:04,4,1.0,0.0,"Time_vector, Calendric_unit, Leaving_traces, Locative_relation"
+75.0,00:12:40,760,00:12:47,00:00:06,6,0.0,0.0,"Ingest_substance, Goal, Building_subparts, Personal_relationship"
+76.0,00:12:49,769,00:12:52,00:00:03,3,0.0,1.0,"Businesses, Performers_and_roles"
+77.0,00:12:58,778,00:13:02,00:00:04,4,0.0,0.0,"Calendric_unit, Stimulus_focus"
+78.0,00:13:02,782,00:13:15,00:00:12,12,1.0,1.0,"Performers_and_roles, Locale_by_use, Locative_relation, Hit_or_miss, Ingest_substance"
+79.0,00:13:15,795,00:13:23,00:00:07,7,0.0,0.0,"Cardinal_numbers, Communication, Concessive"
+80.0,00:13:23,803,00:13:24,00:00:01,1,0.0,0.0,
+81.0,00:13:26,806,00:13:30,00:00:03,3,1.0,0.0,"Possession, Locative_relation, Success_or_failure, Vehicle"
+82.0,00:13:33,813,00:13:49,00:00:15,15,0.0,1.0,"Spatial_contact, Performers_and_roles, Part_orientational, Spatial_contact"
+83.0,00:13:53,833,00:14:01,00:00:08,8,1.0,0.0,"Morality_evaluation, Spatial_contact, Locative_relation, Relative_time, Cotheme"
+84.0,00:14:02,842,00:14:07,00:00:05,5,0.0,0.0,"Proportional_quantity, Hindering, Certainty"
+85.0,00:14:19,859,00:14:21,00:00:02,2,0.0,0.0,
+86.0,00:14:23,863,00:14:37,00:00:14,14,1.0,1.0,"Quantified_mass, Correctness, Temporal_collocation, Certainty, First_experience, Awareness, Performers_and_roles, Temporal_collocation, Locative_relation, Cogitation, Quantified_mass, People, Ingest_substance"
+87.0,00:14:38,878,00:14:42,00:00:04,4,1.0,1.0,"Facial_expression, Idiosyncrasy, Entity, Performers_and_roles, Coincidence, Locative_relation"
+88.0,00:14:43,883,00:15:02,00:00:18,18,0.0,0.0,"Degree, Calendric_unit, Calendric_unit, Personal_relationship, Calendric_unit, Sole_instance, Cardinal_numbers"
+89.0,00:15:02,902,00:15:03,00:00:00,0,0.0,0.0,
+90.0,00:15:04,904,00:15:18,00:00:13,13,0.0,1.0,"Awareness, Type, Rite, Desirability, Reason, Thriving, Entity, Attention_getting, Performers_and_roles, Protecting, Time_vector, Stimulus_focus"
+91.0,00:15:19,919,00:15:25,00:00:05,5,0.0,1.0,"Performers_and_roles, Spatial_contact, Calendric_unit, Partitive"
+92.0,00:15:26,926,00:15:32,00:00:05,5,1.0,0.0,Locative_relation
+93.0,00:15:33,933,00:15:39,00:00:05,5,1.0,0.0,"Thriving, Cause_change, Locative_relation, Degree"
+94.0,00:15:40,940,00:15:50,00:00:10,10,1.0,0.0,"Roadways, Roadways, Correctness, Locative_relation, Partitive"
+95.0,00:15:51,951,00:15:52,00:00:00,0,0.0,0.0,
+96.0,00:15:53,953,00:16:15,00:00:22,22,1.0,1.0,"Part_ordered_segments, Thriving, Becoming_aware, Roadways, Locative_relation, Goal, Reason, People_by_vocation, Performers_and_roles, Locative_relation"
+97.0,00:16:22,982,00:16:36,00:00:14,14,1.0,0.0,"Cotheme, Locative_relation, Size, Spatial_contact, Similarity, Measure_linear_extent, Time_vector"
+98.0,00:16:38,998,00:16:45,00:00:07,7,1.0,0.0,"Temporal_collocation, Desirability, Getting, Ranked_expectation, Political_locales"
+99.0,00:16:46,1006,00:16:55,00:00:08,8,1.0,1.0,"Locative_relation, Performers_and_roles, Capability, Locative_relation, Seeking, Used_up, Measure_volume, Risky_situation, Risky_situation"
+100.0,00:16:56,1016,00:16:57,00:00:00,0,0.0,0.0,
+101.0,00:17:04,1024,00:17:05,00:00:01,1,0.0,0.0,
+102.0,00:17:07,1027,00:17:14,00:00:07,7,1.0,0.0,"Temporal_collocation, Touring"
+103.0,00:17:15,1035,00:17:21,00:00:06,6,0.0,0.0,
+104.0,00:17:23,1043,00:17:36,00:00:12,12,1.0,0.0,"Hedging, Perception_active, Time_vector, Getting, Coincidence, Locative_relation, Seeking, Spatial_contact"
+105.0,00:17:36,1056,00:17:38,00:00:02,2,0.0,0.0,
+106.0,00:17:39,1059,00:17:42,00:00:03,3,0.0,0.0,"Familiarity, Spatial_contact"
+107.0,00:17:44,1064,00:17:49,00:00:04,4,0.0,0.0,"Quantified_mass, Morality_evaluation"
+108.0,00:17:50,1070,00:17:52,00:00:01,1,0.0,0.0,
+109.0,00:17:59,1079,00:18:11,00:00:11,11,1.0,0.0,"Spatial_contact, Locative_relation"
+110.0,00:18:13,1093,00:18:25,00:00:12,12,0.0,0.0,"Degree, Linguistic_meaning, Partitive, Likelihood, Subjective_influence"
+111.0,00:18:26,1106,00:18:33,00:00:07,7,0.0,0.0,"Experience_bodily_harm, Sole_instance, Quitting_a_place, Time_vector, Position_on_a_scale"
+112.0,00:18:35,1115,00:18:38,00:00:02,2,0.0,0.0,Purpose
+113.0,00:18:38,1118,00:18:52,00:00:13,13,1.0,1.0,"Judgment, Performers_and_roles, Temporal_collocation, Responsibility, Experiencer_focus, Progression, Cause_to_make_progress"
+114.0,00:18:52,1132,00:18:57,00:00:05,5,0.0,0.0,Means
+115.0,00:18:58,1138,00:19:06,00:00:07,7,0.0,1.0,"Intoxicants, Partitive, Event, Performers_and_roles, Degree, Used_up"
+116.0,00:19:06,1146,00:19:16,00:00:10,10,1.0,0.0,"Type, Attempt_suasion, Goal, Resolve_problem, Means, Locative_relation, Calendric_unit, Location_in_time, Locative_relation, Partitive"
+117.0,00:19:16,1156,00:19:41,00:00:24,24,1.0,1.0,"Relative_time, Calendric_unit, Catching_fire, Proportional_quantity, Purpose, Cardinal_numbers, Becoming_aware, Means, Locative_relation, Subjective_influence, Time_vector, Locative_relation, Aggregate, Performers_and_roles, Cardinal_numbers, Trendiness, Examination, Thriving, Getting, Possibility"
+118.0,00:19:42,1182,00:19:45,00:00:02,2,0.0,0.0,Expectation
+119.0,00:19:46,1186,00:19:49,00:00:03,3,1.0,0.0,"Ingestion, Locative_relation, Eclipse, Responsibility, Placing"
+120.0,00:19:53,1193,00:19:56,00:00:03,3,0.0,0.0,"Desirability, Leadership, Partitive, Locale_by_use"
+121.0,00:20:03,1203,00:20:28,00:00:24,24,1.0,0.0,"Morality_evaluation, Degree, Required_event, Warning, Degree, Locative_relation, Preventing_or_letting, Team"
+122.0,00:20:30,1230,00:20:39,00:00:08,8,1.0,0.0,"Concessive, Locative_relation, Shaped_part"
+123.0,00:20:41,1241,00:20:46,00:00:05,5,1.0,0.0,"Morality_evaluation, Desirability, Motion, Time_vector, Temporal_collocation"
+124.0,00:20:52,1252,00:20:54,00:00:02,2,0.0,0.0,
+125.0,00:20:55,1255,00:21:09,00:00:13,13,1.0,1.0,"Continued_state_of_affairs, Performers_and_roles, Coming_up_with, Locative_relation, Perception_active, Experiencer_focus"
+126.0,00:21:09,1269,00:21:17,00:00:07,7,1.0,1.0,"Spatial_contact, Locative_relation, Partitive, Locative_relation, Locative_relation, Performers_and_roles"
+127.0,00:21:17,1277,00:21:27,00:00:09,9,1.0,0.0,"Existence, Locative_relation, Locative_relation, Time_vector, Condition_symptom_relation, Experimentation"
+128.0,00:21:27,1287,00:21:33,00:00:05,5,0.0,0.0,Accompaniment
+129.0,00:21:33,1293,00:21:40,00:00:07,7,0.0,1.0,"Performers_and_roles, Team"
+130.0,00:21:40,1300,00:21:45,00:00:04,4,0.0,0.0,"Concessive, Agree_or_refuse_to_act, Opinion, Killing"
+131.0,00:21:46,1306,00:22:02,00:00:16,16,0.0,1.0,"Touring, Time_vector, Just_found_out, Correctness, Political_locales, Performers_and_roles, Killing, Means"
+132.0,00:22:03,1323,00:22:24,00:00:21,21,1.0,1.0,"Spatial_contact, Calendric_unit, Performers_and_roles, Ordinal_numbers, Entity, Spatial_contact, Degree, Locative_relation, Communication_noise, Calendric_unit, Correctness, Performers_and_roles, Collaboration, Thriving, Coincidence, Locative_relation"
+133.0,00:22:25,1345,00:22:27,00:00:02,2,0.0,0.0,"Awareness, Desirability, Experiencer_focus, Degree"
+134.0,00:22:27,1347,00:22:47,00:00:19,19,1.0,0.0,"Desirability, Thriving, Proportional_quantity, Time_vector, Sole_instance, Locative_relation, Ordinal_numbers, Sole_instance, Personal_relationship, Event_instance"
+135.0,00:22:47,1367,00:22:57,00:00:10,10,1.0,0.0,"Using, Trap, Locative_relation, Negation, Thriving, Cause_change, Operating_a_system, Ingestion"
+136.0,00:23:13,1393,00:23:21,00:00:08,8,0.0,0.0,Secrecy_status
+137.0,00:23:22,1402,00:23:23,00:00:00,0,0.0,0.0,
+138.0,00:23:24,1404,00:23:36,00:00:11,11,0.0,1.0,"Performers_and_roles, Being_located, Spatial_contact"
+139.0,00:23:36,1416,00:23:48,00:00:11,11,0.0,0.0,"Cause_change_of_position_on_a_scale, Goal, Sole_instance, Degree, Perception_active"
+140.0,00:23:49,1429,00:24:01,00:00:11,11,0.0,0.0,"Limitation, Hedging"
+141.0,00:24:02,1442,00:24:08,00:00:05,5,0.0,1.0,Performers_and_roles
+142.0,00:24:10,1450,00:24:31,00:00:21,21,1.0,0.0,"Intentionally_act, Locative_relation, Temporal_collocation, Differentiation, Degree"
+143.0,00:24:32,1472,00:24:55,00:00:22,22,0.0,1.0,"Ingest_substance, Cause_change_of_position_on_a_scale, Degree, Travel, Experimentation, Cotheme, Performers_and_roles, Building, Spatial_contact"
+144.0,00:25:09,1509,00:25:17,00:00:08,8,1.0,0.0,"Calendric_unit, Leaving_traces, Locative_relation, Locative_relation, Partitive"
+,,,,,,59,35,

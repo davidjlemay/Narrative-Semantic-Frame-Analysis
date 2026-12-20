@@ -1,0 +1,12 @@
+# raw and large derived data stay out of git
+data/raw/
+*.nii
+*.mat
+*.img
+*.hdr
+!results/maps/*.nii.gz
+nilearn_cache/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store

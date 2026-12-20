@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Localising Meaning: Mapping Neuro-Semantic Function Through Semantic Frame Analysis (code and results)"
+authors:
+  - family-names: Lemay
+    given-names: David John
+repository-code: "https://github.com/davidjlemay/Narrative-Semantic-Frame-Analysis"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+preferred-citation:
+  type: article
+  title: "Localising Meaning: Mapping Neuro-Semantic Function Through Semantic Frame Analysis"
+  authors:
+    - family-names: Lemay
+      given-names: David John
+  journal: "arXiv preprint"
+  identifier: "[ARXIV ID – to be added]"

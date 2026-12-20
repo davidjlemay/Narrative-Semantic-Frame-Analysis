@@ -1,0 +1,33 @@
+index,In,Onset (s),Out,Duration,Duration (s),Value,Locative,Performative,Frame
+0.0,00:00:25,25,00:00:39,00:00:13,13,L,1.0,1.0,"Directional_locative_relation, Location_in_time, Emotion_directed, Touring, People, Degree, Cause_change_of_position_on_a_scale, Locative_relation, Partitive"
+1.0,00:00:45,45,00:00:59,00:00:13,13,P,0.0,1.0,"Cogitation, Process_end, Desirability"
+2.0,00:00:59,59,00:01:22,00:00:23,23,L,1.0,0.0,"Proportional_quantity, Likelihood, Event"
+3.0,00:01:24,84,00:01:46,00:00:21,21,L,1.0,0.0,"Time_vector, Getting, Forming_relationships, Spatial_contact, Entity, Cardinal_numbers, Locative_relation, Locative_relation"
+4.0,00:01:46,106,00:01:49,00:00:03,3,,,,Subordinates_and_superiors
+5.0,00:01:53,113,00:02:07,00:00:14,14,,1.0,1.0,"Locative_relation, Ingest_substance, Locative_relation, Placing, People, Accompaniment, Facial_expression, Negation, Entity, Thriving, Giving"
+6.0,00:02:07,127,00:02:29,00:00:22,22,P,1.0,1.0,"Used_up, Cotheme, Goal, Experiencer_focus, Cause_change_of_position_on_a_scale, Spatial_contact, Building_subparts, Entity, Performers_and_roles, Degree"
+7.0,00:02:32,152,00:02:41,00:00:09,9,,,,
+8.0,00:02:42,162,00:03:04,00:00:22,22,P,0.0,1.0,"Hiring, Sufficiency"
+9.0,00:03:06,186,00:03:37,00:00:30,30,P,1.0,1.0,"Communication, Catching_fire, Halt, Negation, Placing, Getting, Proportional_quantity, Measure_linear_extent, Becoming_aware, Sex, Body_parts, Locative_relation, Experiencer_focus"
+10.0,00:03:38,218,00:03:48,00:00:09,9,P,0.0,1.0,"Communication, Education_teaching, Means, Locative_relation, Locative_relation, Natural_features"
+11.0,00:03:49,229,00:04:18,00:00:29,29,LP,1.0,1.0,"Evidence, Experiencer_focus, Communication, Assistance, Locative_relation, Goal, Placing, Communication, Spatial_contact, Vehicle, Awareness, Stimulus_focus, Hedging, Kinship, Performers_and_roles, Locative_relation, Spatial_contact, Containers, Spatial_contact"
+12.0,00:04:18,258,00:04:24,00:00:05,5,P,0.0,1.0,"Locative_relation, Detaining, Communication, Performers_and_roles, Cause_to_move_in_place"
+13.0,00:04:26,266,00:04:41,00:00:14,14,P,0.0,1.0,"Assistance, Locative_relation, Likelihood, Performers_and_roles, Correctness, Concessive, Performers_and_roles, Education_teaching, Locative_relation"
+14.0,00:04:43,283,00:04:47,00:00:04,4,,,,
+15.0,00:04:48,288,00:05:02,00:00:14,14,L,1.0,0.0,"Type, Partitive, Taking_time, Cause_change_of_position_on_a_scale, Locative_relation"
+16.0,00:05:03,303,00:05:48,00:00:45,45,LP,1.0,1.0,"Cotheme, Performers_and_roles, Labeling, Secrecy_status, Locative_relation, Spatial_contact, Location_in_time, Locative_relation, Cardinal_numbers, Giving, Spatial_contact, Partitive, Used_up, Time_vector, Cogitation, Communication, Getting, Concessive, Required_event, Proportional_quantity, Assistance, Degree, Proportional_quantity, Communication"
+17.0,00:05:50,350,00:05:52,00:00:02,2,,,,
+18.0,00:05:53,353,00:06:03,00:00:10,10,P,0.0,1.0,"Performers_and_roles, Ingest_substance, Concessive, Cogitation, Cause_change"
+19.0,00:06:04,364,00:06:21,00:00:16,16,L,1.0,1.0,"Temporal_collocation, Locative_relation, Building_subparts, Proportional_quantity, Ambient_temperature, Cogitation, Temporal_collocation, Communication, Communication, Sex"
+20.0,00:06:22,382,00:06:41,00:00:18,18,L,1.0,1.0,"Seeking, Locative_relation, Touring, Degree, Temporal_collocation, Communication, Expectation, Experiencer_focus, Linguistic_meaning, Ingest_substance, Degree, Locative_relation"
+21.0,00:06:43,403,00:07:02,00:00:19,19,P,0.0,1.0,"Body_parts, Roadways, Experiencer_focus, Rite, People, Thriving"
+22.0,00:07:13,433,00:07:29,00:00:16,16,P,0.0,1.0,"Feeling, Performers_and_roles, Sound_level, Hearsay"
+23.0,00:07:31,451,00:07:48,00:00:16,16,P,0.0,1.0,"Expectation, Detaining"
+24.0,00:07:48,468,00:07:55,00:00:06,6,L,1.0,1.0,"Locative_relation, Locative_relation, Communication"
+25.0,00:07:56,476,00:08:11,00:00:14,14,L,1.0,1.0,"Communication, Locative_relation, Possession, Proportional_quantity, Entity, Locative_relation"
+26.0,00:08:15,495,00:08:16,00:00:01,1,,,,
+27.0,00:08:19,499,00:08:31,00:00:12,12,P,0.0,1.0,"Experiencer_focus, Performers_and_roles, Non-gradable_proximity, Locative_relation, Means, Means"
+28.0,00:08:32,512,00:08:36,00:00:04,4,L,1.0,0.0,"Expectation, Time_vector"
+29.0,00:08:40,520,00:09:03,00:00:23,23,L,1.0,1.0,"Aging, Sufficiency, Locative_relation, Cogitation, Thriving, Type, Temporal_subregion"
+30.0,00:09:03,543,00:09:20,00:00:16,16,P,0.0,1.0,"Cause_change_of_position_on_a_scale, Surviving, Halt, Cogitation, Halt, Degree, Perception_active"
+31.0,00:09:20,560,00:09:31,00:00:11,11,LP,1.0,1.0,"Desiring, Temporal_collocation, Ingestion"
