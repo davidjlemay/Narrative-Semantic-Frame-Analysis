@@ -68,3 +68,4 @@ See `CITATION.cff`. Please also cite the Narratives dataset.
 
 - **Code** (`notebooks/`, `scripts/`, `analysis/`): MIT, see `LICENSE`.
 - **Derived data, tables and figures** (`data/`, `results/`): CC BY-NC 4.0, see `LICENSE-DATA`.
+- `notebooks/exploratory/bronx_functional_connectivity.ipynb` is adapted from a nilearn documentation example (BSD 3-Clause); that notice applies to the adapted portions.

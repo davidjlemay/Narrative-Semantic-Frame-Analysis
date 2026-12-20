@@ -2,10 +2,6 @@ MIT License
 
 Copyright (c) 2026 David John Lemay
 
-This licence covers the code in this repository: notebooks/, scripts/ and
-analysis/. Derived data, tables and figures (data/, results/) are licensed
-separately under CC BY-NC 4.0; see LICENSE-DATA.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -23,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Third-party notice: notebooks/exploratory/bronx_functional_connectivity.ipynb
-is adapted from a nilearn documentation example distributed under the
-BSD 3-Clause licence; that notice applies to the adapted portions.
